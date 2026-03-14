@@ -7,7 +7,7 @@ import pdfplumber
 import requests
 
 
-DEEPSEEK_API_KEY = "sk-bc3f2e9c549f422d93f28d6eb7005da3"
+DEEPSEEK_API_KEY = "********************"   #这里使用的是deepseek作为agent接入,可以按需自己替换
 
 
 def ask_deepseek(content: str) -> str:
