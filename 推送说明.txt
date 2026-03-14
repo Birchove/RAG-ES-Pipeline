@@ -1,0 +1,16 @@
+本仓库已在本地完成提交，请按以下步骤完成 GitHub 上传：
+
+1. 在 GitHub 上新建仓库
+   - 打开 https://github.com/new
+   - 登录账号 Birchove
+   - Repository name 填写：RAG-ES-Pipeline
+   - 选择 Public，不要勾选 "Add a README file"
+   - 点击 Create repository
+
+2. 在本地推送（在 RAG-ES-Pipeline 目录下执行）
+   cd "D:\ai_engineer\第6周-RAG工程化实现\Week06\RAG-ES-Pipeline"
+   git push -u origin main
+
+若已存在同名空仓库，直接执行第 2 步即可。
+
+远程地址已配置为：git@github.com:Birchove/RAG-ES-Pipeline.git（SSH）
